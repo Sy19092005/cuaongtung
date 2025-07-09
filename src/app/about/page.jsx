@@ -71,7 +71,7 @@ const AboutPage = async () => {
           {pageData?.metadata.heading}
         </h1>
         <div className="flex flex-col md:flex-row-reverse justify-between">
-          {pageData.metadata.image && (
+          {/* {pageData.metadata.image && (
             <div className="relative max-w-[200px] md:max-w-sm mb-12">
               <Image
                 src={pageData.metadata.image?.imgix_url}
@@ -87,7 +87,7 @@ const AboutPage = async () => {
                 className="w-fit"
               />
             </div>
-          )}
+          )} */}
           <div className="flex-1 mt-12 md:mt-0 flex flex-col justify-start gap-y-8 pr-12">
             <div
               className="text-fore-primary mb-8 space-y-4"

@@ -1,3 +1,4 @@
+import React from 'react';
 import { getAllPosts, getPageBySlug } from '@/lib/cosmic'
 import IntroSection from '@/sections/IntroSection'
 import AboutMeSection from '@/sections/AboutMeSection'
@@ -7,6 +8,7 @@ import PostsSection from '@/sections/PostsSection'
 import ContactSection from '@/sections/ContactSection'
 import { draftMode } from 'next/headers'
 import getMetadata from 'helpers/getMetadata'
+import BackToTopButton from '@/components/BackToTopButton'
 
 async function getData() {
   const { isEnabled } = draftMode()
@@ -86,7 +88,7 @@ const HomePage = async () => {
         socials={pageData?.metadata.socials}
       />
       <AboutMeSection bodyText={pageData?.metadata.about} />
-      <ToolboxSection />
+      {/* <ToolboxSection /> */}
       <WorksSection posts={allWorks} />
       <PostsSection posts={allPosts} />
       <ContactSection
@@ -94,6 +96,7 @@ const HomePage = async () => {
         bodyText={pageData?.metadata.contact_text}
         email={pageData?.metadata.socials.metadata.email}
       />
+      <BackToTopButton />
     </>
   )
 }

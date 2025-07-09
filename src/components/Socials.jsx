@@ -17,6 +17,8 @@ const Socials = ({ resume, email, github, linkedin }) => {
       <span className="flex gap-x-5 ml-2">
         <a
           href={`mailto:${email}`}
+          target="_blank"
+          rel="noreferrer"
           className="group cursor-pointer"
           aria-label="Email"
           title="Email"
@@ -25,6 +27,8 @@ const Socials = ({ resume, email, github, linkedin }) => {
         </a>
         <a
           href={`https://github.com/${github}`}
+          target="_blank"
+          rel="noreferrer"
           className="group cursor-pointer"
           aria-label="Github"
           title="Github"
@@ -33,6 +37,8 @@ const Socials = ({ resume, email, github, linkedin }) => {
         </a>
         <a
           href={`https://www.linkedin.com/in/${linkedin}`}
+          target="_blank"
+          rel="noreferrer"
           className="group cursor-pointer"
           aria-label="Linkedin"
           title="Linkedin"
@@ -43,4 +49,5 @@ const Socials = ({ resume, email, github, linkedin }) => {
     </div>
   )
 }
+
 export default Socials
